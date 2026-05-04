@@ -1,0 +1,10 @@
+.editorWrap {
+  flex: 1;
+  min-height: 0;
+  overflow: hidden;
+  position: relative;
+}
+
+.editorWrap :global(.monaco-editor) {
+  font-variant-ligatures: contextual;
+}
